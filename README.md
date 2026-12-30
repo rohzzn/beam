@@ -7,6 +7,7 @@
     No account, no subscription. Nothing ever leaves your PC.
   </p>
   <p><a href="https://github.com/rohzzn/beam/releases/latest"><strong>Download for Windows →</strong></a></p>
+  <p><a href="https://buymeacoffee.com/rohzzn"><img src="https://raw.githubusercontent.com/rohzzn/.github/main/coffee.gif" width="262" alt="Buy me a coffee"></a></p>
 </div>
 
 <br />
